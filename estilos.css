@@ -60,7 +60,7 @@ a, button, select, summary { -webkit-tap-highlight-color: transparent; }
 .saltar:focus { top: 1rem; }
 
 /* MENÚ. En ordenador ocupa la izquierda. En móvil se abre con el botón de la cabecera. */
-.barra-movil, .cerrar { display: none; }
+.barra-movil, .cerrar, .plegar, .desplegar { display: none; }
 .lateral {
   position: fixed;
   inset: 0 auto 0 0;
@@ -80,7 +80,41 @@ a, button, select, summary { -webkit-tap-highlight-color: transparent; }
   color: white;
 }
 @media (min-width: 62rem) {
-  .lateral[popover] { display: flex; }
+  .lateral[popover] { display: flex; transition: transform .3s ease, visibility 0s; }
+  main { transition: margin-left .3s ease; }
+  .identidad { position: relative; }
+  /* Botón para plegar, en la esquina del menú. */
+  .plegar, .desplegar {
+    place-items: center;
+    width: 2.6rem;
+    height: 2.6rem;
+    border-radius: .75rem;
+    color: #d6d5ee;
+    transition: background-color .18s, color .18s;
+  }
+  .plegar { display: grid; position: absolute; top: .7rem; right: -.6rem; }
+  .plegar:hover { background: #ffffff14; color: white; }
+  /* Botón flotante para volver a abrir el menú. */
+  .desplegar {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 6;
+    color: white;
+    background: var(--noche);
+    border: 1px solid #ffffff26;
+    box-shadow: 0 .4rem 1.2rem #07062240;
+  }
+  .desplegar:hover { background: #24234a; }
+  .desplegar .icono { width: 1.5rem; height: 1.5rem; }
+  /* Menú plegado: se desliza a la izquierda y el contenido ocupa todo el ancho. */
+  .menu-plegado .lateral[popover] {
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform .3s ease, visibility 0s .3s;
+  }
+  .menu-plegado main { margin-left: 0; }
+  .menu-plegado .desplegar { display: grid; }
 }
 .identidad {
   display: flex;
@@ -150,12 +184,12 @@ body:has(#documentos:target) .enlaces [href="#documentos"] {
 }
 .pie-menu a {
   display: block;
-  width: min(78%, 14rem);
+  width: min(82%, 15rem);
   margin-inline: auto;
   border-radius: .55rem;
-  overflow: hidden;
-  background: white;
+  transition: opacity .18s;
 }
+.pie-menu a:hover { opacity: .85; }
 .pie-menu img { width: 100%; }
 
 /* PESTAÑAS. Los destinos # de los enlaces deciden qué sección está visible. */

@@ -57,7 +57,10 @@ de los recursos comparten img/recursos.webp en una cuadrícula de 2 × 2.
 La tipografía de los títulos es Colmillos, creada para la campaña. Usa DM Sans
 para el texto. Su licencia se incluye en la carpeta fuentes.
 
-El logotipo de SAFA se conserva en azul y blanco, tal como lo ha enviado el
-equipo. El menú usa el mismo archivo img/safa-reyes.webp en todas las secciones.
+El menú usa img/safa-reyes-blanco.webp, una versión del logotipo de SAFA en
+blanco con fondo transparente para que se lea sobre el azul oscuro. El original
+en azul y blanco se conserva en img/safa-reyes.webp.
+En ordenador, el botón « de la esquina del menú lo pliega y el botón ☰ que
+aparece arriba a la izquierda lo vuelve a abrir. La web recuerda la elección.
 El fondo del menú se dibuja con img/pulso.svg. La ilustración de la portada
 aparece en index.html y estilos.css. Si la renombras, actualiza ambas rutas.

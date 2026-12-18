@@ -51,6 +51,7 @@
     </symbol>
     <symbol id="menu-icono" viewBox="0 0 24 24"><path d="M3 5.5h18M3 12h18M3 18.5h18"/></symbol>
     <symbol id="cerrar" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="plegar" viewBox="0 0 24 24"><path d="m11 6-6 6 6 6m8-12-6 6 6 6"/></symbol>
     <symbol id="lista" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
     <symbol id="grupo" viewBox="0 0 24 24">
       <path d="M2 20v-1a5 5 0 0 1 5-5h3a5 5 0 0 1 5 5v1m6 0v-1a5 5 0 0 0-4.1-4.9M15 4a3.5 3.5 0 0 1 0 6.9"/><circle cx="8.5" cy="7.5" r="3.5"/>
@@ -68,13 +69,21 @@
     </a>
   </header>
 
-  <!-- El menú lateral se convierte en un panel desplegable en pantallas pequeñas. -->
+  <!-- En ordenador este botón vuelve a abrir el menú lateral cuando está plegado. -->
+  <button class="desplegar" type="button" aria-controls="menu" aria-expanded="true" aria-label="Abrir el menú">
+    <svg class="icono" aria-hidden="true"><use href="#menu-icono"/></svg>
+  </button>
+
+  <!-- El menú lateral se pliega en ordenador y se convierte en un panel desplegable en pantallas pequeñas. -->
   <nav class="lateral" id="menu" aria-label="Menú principal" popover="auto">
     <div class="identidad">
       <a class="marca" href="#introduccion">
         <img src="img/gota.svg" width="75" height="66" alt="">
         <span>Somos <strong>vampiros</strong></span>
       </a>
+      <button class="plegar" type="button" aria-controls="menu" aria-expanded="true" aria-label="Cerrar el menú">
+        <svg class="icono" aria-hidden="true"><use href="#plegar"/></svg>
+      </button>
       <button class="cerrar" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Cerrar el menú">
         <svg class="icono" aria-hidden="true"><use href="#cerrar"/></svg>
       </button>
@@ -94,7 +103,7 @@
     </div>
     <div class="pie-menu">
       <a href="https://sevilla-reyes.safa.edu/" target="_blank" rel="noopener noreferrer">
-        <img src="img/safa-reyes.webp" width="1213" height="574" alt="SAFA Nuestra Señora de los Reyes, Sevilla. Web del centro">
+        <img src="img/safa-reyes-blanco.webp" width="1092" height="422" alt="SAFA Nuestra Señora de los Reyes, Sevilla. Web del centro">
       </a>
     </div>
   </nav>
@@ -345,7 +354,7 @@
     </footer>
   </main>
 
-  <!-- Accesibilidad con teclado y cierre del menú móvil al cambiar de sección. -->
+  <!-- Accesibilidad con teclado, cierre del menú móvil al cambiar de sección y menú plegable en ordenador. -->
   <script>
     const menu = document.getElementById('menu');
     function marcarSeccion() {
@@ -362,6 +371,21 @@
     menu.addEventListener('click', (evento) => {
       if (evento.target.closest('a') && menu.matches(':popover-open')) menu.hidePopover();
     });
+
+    // Menú plegable en ordenador. La clase menu-plegado en <body> lo oculta y la web ocupa todo el ancho.
+    const botonPlegar = document.querySelector('.plegar');
+    const botonDesplegar = document.querySelector('.desplegar');
+    function cambiarMenu(plegado, moverFoco) {
+      document.body.classList.toggle('menu-plegado', plegado);
+      botonPlegar.setAttribute('aria-expanded', !plegado);
+      botonDesplegar.setAttribute('aria-expanded', !plegado);
+      if (moverFoco) (plegado ? botonDesplegar : botonPlegar).focus();
+      try { localStorage.setItem('menuPlegado', plegado); } catch (error) {}
+    }
+    botonPlegar.addEventListener('click', () => cambiarMenu(true, true));
+    botonDesplegar.addEventListener('click', () => cambiarMenu(false, true));
+    // Recuerda si el visitante dejó el menú plegado la última vez.
+    try { if (localStorage.getItem('menuPlegado') === 'true') cambiarMenu(true, false); } catch (error) {}
   </script>
 </body>
 </html>
