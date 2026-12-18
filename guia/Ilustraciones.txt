@@ -1,0 +1,49 @@
+ILUSTRACIONES DE LA CAMPAÑA
+
+PORTADA
+
+La portada se guarda en img/safita-furgoneta.webp. Se ha utilizado el generador
+de imágenes integrado de ChatGPT para editar la ilustración original de Safita
+con la fotografía de la furgoneta como referencia.
+
+Instrucción de edición de la portada
+
+Edita la PRIMERA imagen de la mascota Safita en una plaza. Es la ilustración exacta de portada de una campaña escolar española. La SEGUNDA imagen, la foto, sirve ÚNICAMENTE de referencia del tipo de furgoneta. Entrega la ilustración de la primera imagen entera, apaisada 3:2, a sangre, sin interfaz.
+Conserva la primera imagen con una fidelidad extrema. Mantén a Safita exactamente igual, sin rediseñar ni desplazar o recortar la mascota: mismo engranaje azul, cara alegre, dos colmillos, capa, guantes, mano con pulgar arriba, zapatos enteros, bolsa de sangre con corazón rojo, proporciones, posición, tamaño, materiales, reflejos cálidos sobre los adoquines y acabado de animación 3D de gran calidad. Conserva el espacio azul marino oscuro a la izquierda, el encuadre y los márgenes superior e inferior. 
+Sustituye completamente el autobús de la derecha por UNA SOLA furgoneta sanitaria de donación de sangre, del tipo de la furgoneta pequeña que se ve en la IZQUIERDA de la foto de referencia. Deja fuera el remolque y el camión de la derecha de la foto. Furgoneta compacta de transporte sanitario, de techo normal, dos ejes y ruedas realistas, morro corto con capó prominente, parabrisas inclinado, una puerta lateral corredera, carrocería blanca con franja roja continua en la parte inferior y símbolo nítido de gota de sangre roja en el lateral blanco. Conserva la orientación del vehículo de la ilustración, visto de tres cuartos con el frontal a la derecha y el costado visible, con los faros cálidos encendidos. Debe verse claramente la furgoneta completa detrás del pulgar, en el tercio derecho, con aire entre el morro y el borde. Nada de autobuses, autocares, camiones, caravanas ni remolques. No añadas ninguna palabra, letras, números ni marcas comerciales.
+Para quitar el aire de Halloween elimina las siluetas de murciélagos, conserva el cielo bonito del anochecer azul con estrellas suaves y una luna natural algo más pequeña, con un poco de luz de atardecer cálida en el horizonte. En el fondo detrás de la furgoneta se ve una acogedora plaza andaluza de Sevilla con fachadas claras y balcones, árboles y farolas, de estilo amable y luminoso, sin castillos ni torres góticas. No alteres el personaje.
+
+MENÚ
+
+El archivo img/safa-reyes.webp es el logotipo que ha facilitado el equipo.
+Se conserva íntegro y sin filtros. El motivo de la gota con el corazón y la
+línea de pulso está dibujado en img/pulso.svg.
+
+RECURSOS
+
+img/recursos.webp
+Los cuatro iconos se han adaptado a partir de las imágenes aportadas para cada recurso. El exterior de cada ilustración es transparente. Antes de difundir la web públicamente, revisad los permisos de uso de las imágenes de referencia.
+
+Instrucción de edición de los iconos
+
+Edit the FOUR attached illustrations into a single SQUARE 1:1 transparent 2-by-2 icon sprite sheet. Keep each of the four supplied subjects, drawing styles, silhouettes, details, and their original angles the same as the corresponding reference. Match the user-provided artwork closely, recoloring only and isolating from the backgrounds. Clean flat 2D illustrations with strong clear outlines, no 3D, no extra decorative effects, no gradients. Each quadrant is a square with one whole, fully contained and centered, isolated icon with a margin of transparent pixels. Use the same visual size in each quadrant, about 78% of each quadrant's width OR height, whichever is longer. No overlap, no border between quadrants, no writing or letters.
+Top LEFT (center 25%,25%), RED: the exact hand-drawn old fashioned two-reel film camera from the first reference, with large left reel and slightly smaller right reel, two white holes, wide rounded rectangular body with hatch-filled panel, six small round buttons, angular lens facing right and offset sketchy pen detail, as pictured. Recolor black to deep cherry red #B81232. Preserve red diagonal hatching on the reels, lens and panel, with warm light pink wash and brighter red highlights. Main camera body very pale red, no black. 
+Top RIGHT (center 75%,25%), PURPLE: the second reference flipchart presentation screen on its exact outlined two-legged stand and crossbar and hanging eyelet. Keep the two thick rollers, pie chart on left with separated segment, short lines, and the five bar chart on lower right. Recolor all outlines and legs to deep violet #55269B. Rollers bright purple, and chart pieces ONLY in different bold and light violet and lilac shades. Keep the inside of the board white. No other colors.
+Bottom LEFT (center 25%,75%), YELLOW: the third reference pinned overlapping blank tilted rectangular instant photo-style posters in a fan with the pushpin at the top. Front sheet angled very slightly counterclockwise, wide bottom margin. Golden yellow #FFD12B for the large center area, saturated yellow, amber and pale soft yellow flat areas for the other sheets. Outlines in dark golden ochre. Cheerful deep yellow tack. Keep the outer sheet frames light yellow buttercream. No other colors.
+Bottom RIGHT (center 75%,75%), BLUE: the fourth reference with folder opened towards right, a single protruding paper sheet with its exact three straight horizontal lines. Retain thick round deep navy-blue #11478F outlines, a vibrant blue #2A8DF0 front flap, light medium blue back flap and pale sky-blue document with deep blue lines.
+Genuine PNG alpha transparency everywhere outside each illustration including through the holes of the easel stand. No white or gray image backgrounds, no fake checkerboard, no colored backdrop, no tiles or boxes, no shadow of any kind. Crisp simple antialiased artwork on full transparency. Only those four objects.
+
+
+NUEVA EDICIÓN DE LOS ICONOS
+
+Se mantiene el dibujo original de la cámara roja. La pizarra, los carteles y la carpeta se han adaptado al mismo estilo con el generador de imágenes de ChatGPT. El color de cada tarjeta se controla en estilos.css con la variable --fondo. Los dibujos tienen el exterior transparente.
+
+Instrucción de edición
+
+Edit this transparent 2 by 2 icon sprite sheet. Keep the red two-reel cinema camera in the TOP LEFT unchanged as the hand-drawn STYLE MASTER. Redraw only the other three illustrations exactly like the red camera, in their current color families and with their current shapes. All four should look drawn by the very same artist with the same pen. Keep framing and positions, camera, chart easel, pinned posters and open folder, and very strictly preserve the original color of each icon. 
+MATCH THE CAMERA: hand inked rounded outlines in the dark saturated shade of the icon’s own color, slightly wobbly contours, occasional little double contour marks or short interior pen highlights ending in a dot as on the camera. Add the camera’s very visible fine parallel diagonal hatching, sloping from upper left to lower right, on selected color fields, in the same color as the outline but slightly lighter and on a lighter tinted fill. Use clean spaced, individually legible pen strokes, a similar number of lines per area to the camera reference at small scale. Flat colored sketchbook doodle style, soft pastel fills with sharp, saturated colored contours. No black ink, no gradients, no 3D, no shadows.
+Top left: preserve this exact red hand drawn movie camera.
+Top right: purple classroom presentation board on a stand. Keep exactly the current front-facing outline, rollers, top eyelet, pie chart, text strokes and rising bars. Make it hand inked, with purple diagonal pen hatching in the rollers and parts of the chart, lavender fill and bold purple outline. Leave the presentation surface near white.
+Bottom left: same group of yellow paper posters at the same angles overlapping in a fan, held together by a yellow pushpin. Keep the instant photo-like thick pale margin on the front poster. Make it hand inked, with deep golden yellow outline and sunshine yellow hatching across the yellow inner part of the top poster and some parts of the other posters, preserving yellow as the main color. No words or symbols.
+Bottom right: same bright blue open file folder with a light blue paper sticking out, three horizontal hand drawn blue lines as before, round corners, deep blue outlines, blue diagonal pen hatching on the front flap. 
+IMPORTANT: 1:1 square PNG with TRUE alpha transparency outside each icon (including between the legs of the stand). No backgrounds at all, no cards, no squares, no panels, no letters, no words. Each of the 4 icons is the same optical size and is fully contained in its own quadrant, centered on its quadrant center (25%/25%, 75%/25%, 25%/75%, 75%/75%). Leave a margin of about 8-10% of each quadrant around the drawing on every side.

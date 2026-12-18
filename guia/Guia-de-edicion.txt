@@ -1,0 +1,63 @@
+SOMOS VAMPIROS
+Guía de edición para 2.º DAM · SAFA Ntra. Sra. de los Reyes
+
+ABRIR Y EDITAR LA WEB
+
+1. Extrae el ZIP completo y abre la carpeta Somos-Vampiros en Visual Studio Code.
+2. Abre index.html en un navegador actualizado. También puedes usar Live Server.
+3. Edita los textos en index.html y el diseño en estilos.css. Guarda y recarga.
+   Conserva las carpetas img, fuentes y recursos junto al HTML.
+
+La web es estática. Funciona sin instalar dependencias y sin conexión, salvo
+los enlaces externos. El pequeño script al final del HTML facilita la navegación
+con teclado, indica la pestaña activa al lector de pantalla y cierra el menú
+móvil al seleccionar una sección.
+
+AÑADIR UN MATERIAL
+
+1. Copia el archivo en la carpeta recursos. Usa nombres cortos sin espacios.
+2. En index.html, busca con Ctrl + F el comentario que te interese.
+
+   EJEMPLO DE VÍDEO         1.º SMR. Vídeo MP4 y subtítulos VTT.
+   EJEMPLO DE PRESENTACIÓN  1.º FP Básica. Descarga en PowerPoint.
+   EJEMPLO DE CARTEL        2.º FP Básica. Miniatura JPG y descarga en PDF.
+   EJEMPLO DE DOCUMENTO     1.º y 2.º FP Básica y 1.º SMR. Descarga en Word.
+
+3. Copia el bloque desde <article class="material"> hasta </article> y pégalo
+   justo después del cierre del comentario (-->). Conserva el ejemplo comentado
+   para reutilizarlo. Sustituye el título y las rutas por los de tu archivo.
+4. En esa sección, borra el párrafo <p class="pendiente">…</p> cuando ya haya
+   un material. Repite el bloque para cada nuevo trabajo.
+5. Comprueba que se reproduce o descarga el archivo y que los títulos, textos
+   alternativos y subtítulos corresponden al contenido real.
+
+El selector de la portada filtra por grupos. Las clases fp1, fp2 y smr de las
+tarjetas indican a qué cursos pertenece cada tipo de material. Se pueden combinar.
+La programación de la web corresponde a 2.º DAM.
+
+ANTES DE DIFUNDIR EL ENLACE O IMPRIMIR EL QR
+
+• Confirma el horario y el acceso de la unidad móvil con el centro. La dirección
+  indicada es la del instituto. En el HTML busca «Horario por confirmar».
+• «SAFA Reyes, Sevilla» en la portada y «Abrir en Google Maps» en La jornada
+  abren la ficha del colegio en la calle Calatrava, 38. Si cambia el lugar,
+  actualiza ambos enlaces y el texto de la dirección en index.html.
+• Revisa con el centro las respuestas sobre salud. En Dudas frecuentes encontrarás
+  los enlaces oficiales. Evita publicar datos personales en los trabajos.
+• Sube index.html, estilos.css y las tres carpetas al alojamiento elegido. Prueba
+  la URL definitiva desde un móvil sin sesión iniciada antes de generar el QR.
+  La vista privada sirve para revisar la plantilla.
+• Las visitas y las donaciones no se registran en esta versión visual.
+
+DISEÑO
+
+Los colores se cambian al inicio de estilos.css, dentro de :root.
+El dibujo principal está en img/safita-furgoneta.webp. Las cuatro ilustraciones
+de los recursos comparten img/recursos.webp en una cuadrícula de 2 × 2.
+La tipografía de los títulos es Colmillos, creada para la campaña. Usa DM Sans
+para el texto. Su licencia se incluye en la carpeta fuentes.
+
+El logotipo de SAFA se conserva en azul y blanco, tal como lo ha enviado el
+equipo. El menú usa el mismo archivo img/safa-reyes.webp en todas las secciones.
+El fondo del menú se dibuja con img/pulso.svg. La ilustración de la portada
+aparece en index.html y estilos.css. Si la renombras, actualiza ambas rutas.

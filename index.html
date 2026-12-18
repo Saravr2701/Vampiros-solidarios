@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11112c">
+  <meta name="description" content="Donación de sangre en SAFA Ntra. Sra. de los Reyes, Sevilla. Te esperamos el miércoles 17 de marzo de 2027. Descubre la campaña y los recursos de nuestro alumnado.">
+  <title>Somos vampiros · Donación de sangre en SAFA Reyes</title>
+  <link rel="icon" href="img/gota.svg" type="image/svg+xml">
+  <link rel="preload" href="fuentes/colmillos.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <!-- Iconos compartidos. Cada uno se reutiliza por su id, sin librerías externas. -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="simbolos" aria-hidden="true">
+    <symbol id="casa" viewBox="0 0 24 24">
+      <path d="M3 10.1 12 3l9 7.1v9.4a1.5 1.5 0 0 1-1.5 1.5H15v-7H9v7H4.5A1.5 1.5 0 0 1 3 19.5Z"/>
+    </symbol>
+    <symbol id="calendario" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="3"/>
+      <path d="M7.5 2.5v5m9-5v5M3 10.5h18M8 14.5h.1m3.9 0h.1m3.9 0h.1M8 18h.1M12 18h.1"/>
+    </symbol>
+    <symbol id="pregunta" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5"/><path d="M8.8 9.2a3.2 3.2 0 0 1 6.3.6c0 2.4-3.1 2.2-3.1 4.1M12 17.4h.01"/>
+    </symbol>
+    <symbol id="play" viewBox="0 0 24 24">
+      <rect x="2.2" y="4.3" width="19.6" height="15.4" rx="3.5"/>
+      <path d="M10 8.7v6.6l5.5-3.3Z" fill="currentColor" stroke-width="1.2"/>
+    </symbol>
+    <symbol id="pizarra" viewBox="0 0 24 24">
+      <path d="M2 3.7h20M4 4v11.2a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V4M12 16.3v3.2m0 0-4 2m4-2 4 2M8 12l3-3 2 2 3-3"/>
+    </symbol>
+    <symbol id="foto" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.6"/>
+      <path d="m3.5 17 4-4 3.4 3.2 5.2-6 4.6 5.2"/>
+    </symbol>
+    <symbol id="archivo" viewBox="0 0 24 24">
+      <path d="M13.5 2.5H6.8a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h10.4a2 2 0 0 0 2-2V8.2Zm0 .5v5.5h5.3M8.5 13h7m-7 4h5"/>
+    </symbol>
+    <symbol id="ubicacion" viewBox="0 0 24 24">
+      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/>
+    </symbol>
+    <symbol id="corazon" viewBox="0 0 24 24">
+      <path d="M12 21S2 15.1 2 8.9C2 3.5 8.1.9 12 6.1 15.9.9 22 3.5 22 8.9 22 15.1 12 21 12 21Z"/>
+    </symbol>
+    <symbol id="libro" viewBox="0 0 24 24">
+      <path d="M12 6.1Q7.8 3.2 2 4.6v14Q7.8 17.2 12 20q4.2-2.8 10-1.4v-14Q16.2 3.2 12 6.1V20"/>
+    </symbol>
+    <symbol id="reloj" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2.5"/>
+    </symbol>
+    <symbol id="menu-icono" viewBox="0 0 24 24"><path d="M3 5.5h18M3 12h18M3 18.5h18"/></symbol>
+    <symbol id="cerrar" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="lista" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="grupo" viewBox="0 0 24 24">
+      <path d="M2 20v-1a5 5 0 0 1 5-5h3a5 5 0 0 1 5 5v1m6 0v-1a5 5 0 0 0-4.1-4.9M15 4a3.5 3.5 0 0 1 0 6.9"/><circle cx="8.5" cy="7.5" r="3.5"/>
+    </symbol>
+  </svg>
+
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="barra-movil">
+    <button type="button" popovertarget="menu" aria-label="Abrir el menú">
+      <svg class="icono" aria-hidden="true"><use href="#menu-icono"/></svg>
+    </button>
+    <a class="marca" href="#introduccion">
+      <img src="img/gota.svg" width="45" height="40" alt="">
+      <span>Somos <strong>vampiros</strong></span>
+    </a>
+  </header>
+
+  <!-- El menú lateral se convierte en un panel desplegable en pantallas pequeñas. -->
+  <nav class="lateral" id="menu" aria-label="Menú principal" popover="auto">
+    <div class="identidad">
+      <a class="marca" href="#introduccion">
+        <img src="img/gota.svg" width="75" height="66" alt="">
+        <span>Somos <strong>vampiros</strong></span>
+      </a>
+      <button class="cerrar" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Cerrar el menú">
+        <svg class="icono" aria-hidden="true"><use href="#cerrar"/></svg>
+      </button>
+    </div>
+
+    <div class="enlaces">
+      <p>La campaña</p>
+      <a href="#introduccion"><svg class="icono" aria-hidden="true"><use href="#casa"/></svg>Introducción</a>
+      <a href="#jornada"><svg class="icono" aria-hidden="true"><use href="#calendario"/></svg>La jornada</a>
+      <a href="#preguntas"><svg class="icono" aria-hidden="true"><use href="#pregunta"/></svg>Dudas frecuentes</a>
+
+      <p>Recursos</p>
+      <a href="#videos"><svg class="icono" aria-hidden="true"><use href="#play"/></svg>Vídeos</a>
+      <a href="#presentaciones"><svg class="icono" aria-hidden="true"><use href="#pizarra"/></svg>Presentaciones</a>
+      <a href="#carteles"><svg class="icono" aria-hidden="true"><use href="#foto"/></svg>Carteles</a>
+      <a href="#documentos"><svg class="icono" aria-hidden="true"><use href="#archivo"/></svg>Documentos</a>
+    </div>
+    <div class="pie-menu">
+      <a href="https://sevilla-reyes.safa.edu/" target="_blank" rel="noopener noreferrer">
+        <img src="img/safa-reyes.webp" width="1213" height="574" alt="SAFA Nuestra Señora de los Reyes, Sevilla. Web del centro">
+      </a>
+    </div>
+  </nav>
+
+  <main id="contenido" tabindex="-1">
+    <!-- PORTADA. Si cambia la fecha o el lugar, revisa también la sección de la jornada. -->
+    <div id="introduccion" tabindex="-1">
+      <header class="portada">
+        <div class="escena">
+          <img src="img/safita-furgoneta.webp" alt="Safita muestra una bolsa de sangre junto a una furgoneta de donación blanca y roja en una plaza de Sevilla." fetchpriority="high" width="1536" height="1024">
+        </div>
+        <div class="mensaje">
+          <p class="etiqueta">
+            <svg viewBox="0 0 20 24" aria-hidden="true"><path fill="currentColor" d="M10 0C8 5 1.5 11 1.5 15.4a8.5 8.5 0 0 0 17 0C18.5 11 12 5 10 0Z"/><path d="M5 15q0 3 3 4" stroke="white" fill="none" stroke-width="1.8" stroke-linecap="round"/></svg>
+            Campaña de donación de sangre
+          </p>
+          <h1 class="lema">
+            <span>Somos vampiros…</span>
+            <span>y queremos</span>
+            <span>tu sangre<svg class="goteo" viewBox="0 0 420 32" aria-hidden="true">
+              <path d="M11 0h18q-5 0-5.8 8.5C22.3 14 23 22 18 22c-4.7 0-3.5-6-3.4-11Q15 3 11 0M60 0h23q-6 0-6 5.4 0 6-4.5 6-4.7 0-5-6.6Q82 0 75 0M172 0h19q-4 1-5 6c-1 6 1.5 11-3.9 11s-3.7-5-4.7-12Q179 1 174 0M258 0h17q-5 0-5 5 0 4-3.9 4-3.8 0-3.8-4Q251 1 247 0M298 0h20q-6 2-6.3 7c-.4 8.4 1.3 18-4.3 18-6 0-3.9-10-4.6-18Q294 1 290 0M389 0h23q-6 2-7 8-.5 6-5 6-4 0-4.3-7Q396 1 390 0"/>
+            </svg></span>
+          </h1>
+          <p class="sublema">No mordemos, salvamos vidas. <strong>¡Dona sangre!</strong></p>
+          <div class="datos">
+            <span><svg class="icono" aria-hidden="true"><use href="#calendario"/></svg><time datetime="2027-03-17">17 de marzo de 2027</time></span>
+            <a href="https://www.google.com/maps/place/Escuelas+Profesionales+de+la+Sagrada+Familia+Nuestra+Se%C3%B1ora+de+los+Reyes/@37.4025622,-5.9945995,17z/data=!3m1!4b1!4m6!3m5!1s0xd126bf7ff12a3cf:0x438da41c551c80d5!8m2!3d37.4025622!4d-5.9945995!16s%2Fg%2F1thd7yfn" target="_blank" rel="noopener noreferrer" aria-label="SAFA Reyes, Sevilla. Abrir en Google Maps en otra pestaña"><svg class="icono" aria-hidden="true"><use href="#ubicacion"/></svg>SAFA Reyes, Sevilla</a>
+          </div>
+          <div class="acciones">
+            <a class="boton principal" href="#jornada"><svg class="icono" aria-hidden="true"><use href="#corazon"/></svg>Quiero donar</a>
+            <a class="boton secundario" href="#recursos"><svg class="icono" aria-hidden="true"><use href="#libro"/></svg>Ver recursos</a>
+          </div>
+        </div>
+      </header>
+
+      <!-- El filtro de cursos usa solo CSS. Conserva las clases de cada curso al añadir nuevas tarjetas. -->
+      <section id="recursos" class="bloque" aria-labelledby="titulo-recursos" tabindex="-1">
+        <div class="fila-titulo">
+          <h2 id="titulo-recursos">Recursos de la <span class="subrayado">campaña</span></h2>
+          <label class="filtro">
+            <svg class="icono" aria-hidden="true"><use href="#grupo"/></svg>
+            <select aria-label="Filtrar recursos por curso">
+              <option value="todos">Todos los cursos</option>
+              <option value="fp1">1.º FP Básica</option>
+              <option value="fp2">2.º FP Básica</option>
+              <option value="smr">1.º SMR</option>
+            </select>
+            <svg class="icono" aria-hidden="true"><use href="#lista"/></svg>
+          </label>
+        </div>
+        <div class="coleccion">
+          <a class="tarjeta video smr" href="#videos">
+            <span class="figura" aria-hidden="true"></span>
+            <h3>Vídeos</h3><span class="curso">1.º SMR</span>
+          </a>
+          <a class="tarjeta diapositivas fp1" href="#presentaciones">
+            <span class="figura" aria-hidden="true"></span>
+            <h3>Presentaciones</h3><span class="curso">1.º FP Básica</span>
+          </a>
+          <a class="tarjeta cartel fp2" href="#carteles">
+            <span class="figura" aria-hidden="true"></span>
+            <h3>Carteles</h3><span class="curso">2.º FP Básica</span>
+          </a>
+          <a class="tarjeta documento fp1 fp2 smr" href="#documentos">
+            <span class="figura" aria-hidden="true"></span>
+            <h3>Documentos</h3>
+            <span class="curso"><span class="para-fp1">1.º FP Básica</span><span class="para-fp2">2.º FP Básica</span><span class="para-smr">1.º SMR</span><span class="para-todos">FP Básica y SMR</span></span>
+          </a>
+        </div>
+      </section>
+      <section class="bloque proyecto" aria-labelledby="titulo-proyecto">
+        <img src="img/gota.svg" width="100" height="87" alt="">
+        <div>
+          <h2 id="titulo-proyecto">¿Por qué somos vampiros?</h2>
+          <p>Porque vamos de clase en clase buscando donantes. El 17 de marzo, la unidad móvil de donación de sangre llega a SAFA Nuestra Señora de los Reyes. Queremos que se sumen estudiantes, familias y vecinos del barrio.</p>
+          <p>Si aún no puedes donar, también puedes ayudar. Cuéntaselo a alguien de casa e invítale a venir contigo.</p>
+          <a class="enlace" href="#jornada">Conoce la jornada de donación</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- JORNADA. Sustituye el horario cuando el centro lo confirme. -->
+    <section class="vista" id="jornada" tabindex="-1" aria-labelledby="titulo-jornada">
+      <header class="cabecera">
+        <p class="antetitulo">Somos vampiros</p>
+        <h1 id="titulo-jornada">Jornada de donación</h1>
+        <p>La unidad móvil viene a nuestro instituto. Anímate a donar o acompaña a alguien que quiera hacerlo.</p>
+      </header>
+      <div class="bloque interior">
+        <h2>¿Cuándo y dónde?</h2>
+        <dl class="agenda">
+          <div>
+            <dt><svg class="icono" aria-hidden="true"><use href="#calendario"/></svg>Fecha</dt>
+            <dd><time datetime="2027-03-17">Miércoles, 17 de marzo de 2027</time></dd>
+          </div>
+          <div>
+            <dt><svg class="icono" aria-hidden="true"><use href="#reloj"/></svg>Horario</dt>
+            <dd>Horario por confirmar</dd>
+          </div>
+          <div>
+            <dt><svg class="icono" aria-hidden="true"><use href="#ubicacion"/></svg>Lugar</dt>
+            <dd>SAFA Ntra. Sra. de los Reyes<br>Calle Calatrava, 38, Sevilla</dd>
+          </div>
+        </dl>
+        <div class="acciones">
+          <a class="boton principal" href="https://www.google.com/maps/place/Escuelas+Profesionales+de+la+Sagrada+Familia+Nuestra+Se%C3%B1ora+de+los+Reyes/@37.4025622,-5.9945995,17z/data=!3m1!4b1!4m6!3m5!1s0xd126bf7ff12a3cf:0x438da41c551c80d5!8m2!3d37.4025622!4d-5.9945995!16s%2Fg%2F1thd7yfn" target="_blank" rel="noopener noreferrer" aria-label="Abrir en Google Maps la ubicación de SAFA Reyes en otra pestaña"><svg class="icono" aria-hidden="true"><use href="#ubicacion"/></svg>Abrir en Google Maps</a>
+        </div>
+        <h2>¿Es tu primera vez?</h2>
+        <p>Trae tu DNI u otro documento que te identifique. Puedes comer con normalidad antes de venir. El equipo sanitario te hará una breve entrevista y resolverá tus dudas antes de decidir si puedes donar.</p>
+        <a class="enlace" href="#preguntas">Consultar requisitos y dudas frecuentes</a>
+      </div>
+    </section>
+
+    <!-- Información de referencia. Los enlaces oficiales se encuentran debajo de las preguntas. -->
+    <section class="vista" id="preguntas" tabindex="-1" aria-labelledby="titulo-preguntas">
+      <header class="cabecera">
+        <p class="antetitulo">Somos vampiros</p>
+        <h1 id="titulo-preguntas">Dudas frecuentes</h1>
+        <p>Si es la primera vez que donas o tienes alguna duda, empieza por aquí.</p>
+      </header>
+      <div class="bloque interior preguntas">
+        <details open>
+          <summary>¿Puedo donar sangre?</summary>
+          <p>En Andalucía, los requisitos generales son tener entre 18 y 65 años, pesar más de 50 kg y estar bien de salud. El equipo sanitario valorará tu caso en la entrevista previa.</p>
+        </details>
+        <details>
+          <summary>¿Qué tengo que llevar? ¿Debo ir en ayunas?</summary>
+          <p>Lleva tu DNI u otro documento acreditativo. No hace falta ir en ayunas. Puedes hacer una comida normal antes de acudir.</p>
+        </details>
+        <details>
+          <summary>¿Qué ocurre al llegar a la unidad móvil?</summary>
+          <p>Te identificarás y rellenarás un cuestionario. El personal sanitario te entrevistará en privado y hará unas comprobaciones de salud. Si puedes donar, pasarás a la extracción. Después tendrás un rato para descansar y tomar un refrigerio.</p>
+        </details>
+        <details>
+          <summary>¿Cuánto tiempo debe pasar entre donaciones?</summary>
+          <p>Entre dos donaciones de sangre deben pasar al menos dos meses. El máximo anual es de tres donaciones para las mujeres y cuatro para los hombres.</p>
+        </details>
+        <details>
+          <summary>¿Y si soy menor de edad o no puedo donar?</summary>
+          <p>Puedes invitar a tu familia, enseñar los materiales de clase o difundir la fecha de la jornada entre tus vecinos.</p>
+        </details>
+        <div class="fuentes">
+          <h2>Información sanitaria oficial</h2>
+          <p>Para dudas sobre tu situación personal, consulta al equipo sanitario de la unidad móvil.</p>
+          <ul>
+            <li><a class="enlace" href="https://www.juntadeandalucia.es/temas/salud/servicios/donacion-sangre.html" target="_blank" rel="noopener noreferrer">Requisitos para donar en Andalucía</a></li>
+            <li><a class="enlace" href="https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/ciudadania/donar-sangre/preguntas-frecuentes-sobre-la-donacion-de-sangre" target="_blank" rel="noopener noreferrer">Preguntas y respuestas del Servicio Andaluz de Salud</a></li>
+          </ul>
+        </div>
+        <a class="boton principal" href="#jornada"><svg class="icono" aria-hidden="true"><use href="#corazon"/></svg>Quiero donar</a>
+      </div>
+    </section>
+
+    <!--
+      PLANTILLA PARA LOS MATERIALES
+      1. Guarda cada archivo dentro de la carpeta recursos.
+      2. En su sección, elimina el párrafo de clase "pendiente".
+      3. Quita el comentario del ejemplo y cambia su ruta y su título.
+      4. Duplica el bloque <article> por cada nuevo material.
+    -->
+    <section class="vista video" id="videos" tabindex="-1" aria-labelledby="titulo-videos">
+      <header class="cabecera">
+        <p class="antetitulo">Recursos de la campaña</p>
+        <h1 id="titulo-videos">Vídeos</h1>
+        <p>Clips de 1.º de SMR para desmontar mitos sobre la donación de sangre.</p>
+        <span class="figura" aria-hidden="true"></span>
+      </header>
+      <div class="bloque interior">
+        <h2>Vídeos de 1.º de SMR</h2>
+        <p class="pendiente">Aquí podrás ver los cortos de la campaña cuando el alumnado los publique.</p>
+        <!-- EJEMPLO DE VÍDEO. Añade subtítulos para que todas las personas puedan seguirlo.
+        <article class="material">
+          <h3>Mitos sobre la donación</h3>
+          <video controls preload="metadata" playsinline>
+            <source src="recursos/mitos.mp4" type="video/mp4">
+            <track default kind="captions" src="recursos/mitos.vtt" srclang="es" label="Español">
+          </video>
+        </article>
+        -->
+        <a class="boton borde" href="#recursos"><svg class="icono" aria-hidden="true"><use href="#libro"/></svg>Volver a los recursos</a>
+      </div>
+    </section>
+
+    <section class="vista diapositivas" id="presentaciones" tabindex="-1" aria-labelledby="titulo-presentaciones">
+      <header class="cabecera">
+        <p class="antetitulo">Recursos de la campaña</p>
+        <h1 id="titulo-presentaciones">Presentaciones</h1>
+        <p>Diapositivas de 1.º de FP Básica para las charlas de sensibilización en las aulas.</p>
+        <span class="figura" aria-hidden="true"></span>
+      </header>
+      <div class="bloque interior">
+        <h2>Presentaciones de 1.º de FP Básica</h2>
+        <p class="pendiente">Próximamente podrás descargar aquí las presentaciones de las charlas en formato PowerPoint.</p>
+        <!-- EJEMPLO DE PRESENTACIÓN
+        <article class="material">
+          <h3>¿Por qué donar sangre?</h3>
+          <a class="enlace" href="recursos/por-que-donar.pptx" download>Descargar presentación (PPTX)</a>
+        </article>
+        -->
+        <a class="boton borde" href="#recursos"><svg class="icono" aria-hidden="true"><use href="#libro"/></svg>Volver a los recursos</a>
+      </div>
+    </section>
+
+    <section class="vista cartel" id="carteles" tabindex="-1" aria-labelledby="titulo-carteles">
+      <header class="cabecera">
+        <p class="antetitulo">Recursos de la campaña</p>
+        <h1 id="titulo-carteles">Carteles</h1>
+        <p>Diseños de 2.º de FP Básica para dar a conocer la jornada en el instituto y en el barrio.</p>
+        <span class="figura" aria-hidden="true"></span>
+      </header>
+      <div class="bloque interior">
+        <h2>Galería de 2.º de FP Básica</h2>
+        <p class="pendiente">Aquí podrás consultar los carteles de la campaña y descargarlos para compartirlos o imprimirlos.</p>
+        <!-- EJEMPLO DE CARTEL. Describe la imagen y la información importante en el atributo alt.
+        <article class="material">
+          <h3>Jornada de donación</h3>
+          <img src="recursos/cartel.jpg" alt="Donación en SAFA Reyes el 17 de marzo de 2027" loading="lazy">
+          <a class="enlace" href="recursos/cartel.pdf" download>Descargar cartel (PDF)</a>
+        </article>
+        -->
+        <a class="boton borde" href="#recursos"><svg class="icono" aria-hidden="true"><use href="#libro"/></svg>Volver a los recursos</a>
+      </div>
+    </section>
+
+    <section class="vista documento" id="documentos" tabindex="-1" aria-labelledby="titulo-documentos">
+      <header class="cabecera">
+        <p class="antetitulo">Recursos de la campaña</p>
+        <h1 id="titulo-documentos">Documentos</h1>
+        <p>Investigaciones sobre la sangre, sus componentes, los grupos sanguíneos y los requisitos para donar.</p>
+        <span class="figura" aria-hidden="true"></span>
+      </header>
+      <div class="bloque interior">
+        <h2>Trabajos de investigación</h2>
+        <p class="pendiente">Aquí encontrarás los trabajos de 1.º y 2.º de FP Básica y de 1.º de SMR en formato Word.</p>
+        <!-- EJEMPLO DE DOCUMENTO. Indica el curso y el título de cada trabajo.
+        <article class="material">
+          <h3>Grupos sanguíneos y compatibilidad</h3>
+          <p>1.º SMR</p>
+          <a class="enlace" href="recursos/grupos-sanguineos.docx" download>Descargar documento (DOCX)</a>
+        </article>
+        -->
+        <a class="boton borde" href="#recursos"><svg class="icono" aria-hidden="true"><use href="#libro"/></svg>Volver a los recursos</a>
+      </div>
+    </section>
+    <footer>
+      <span>SAFA Ntra. Sra. de los Reyes · Sevilla</span>
+      <span>Web de 2.º DAM · Curso 2026/27</span>
+    </footer>
+  </main>
+
+  <!-- Accesibilidad con teclado y cierre del menú móvil al cambiar de sección. -->
+  <script>
+    const menu = document.getElementById('menu');
+    function marcarSeccion() {
+      const activa = document.querySelector('.vista:target') || document.getElementById('introduccion');
+      document.querySelector('.saltar').href = '#' + activa.id;
+      for (const enlace of menu.querySelectorAll('.enlaces a')) {
+        if (enlace.hash === '#' + activa.id) enlace.setAttribute('aria-current', 'page');
+        else enlace.removeAttribute('aria-current');
+      }
+    }
+
+    marcarSeccion();
+    window.addEventListener('hashchange', marcarSeccion);
+    menu.addEventListener('click', (evento) => {
+      if (evento.target.closest('a') && menu.matches(':popover-open')) menu.hidePopover();
+    });
+  </script>
+</body>
+</html>

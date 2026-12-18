@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 87">
+  <title>Gota vampira</title>
+  <defs>
+    <linearGradient id="alas" x2="0.35" y2="1">
+      <stop stop-color="#b5a0fe"/><stop offset="1" stop-color="#6c58d5"/>
+    </linearGradient>
+    <radialGradient id="rojo" cx="32%" cy="28%" r="80%">
+      <stop stop-color="#ff6262"/><stop offset=".62" stop-color="#ff3046"/><stop offset="1" stop-color="#dc092d"/>
+    </radialGradient>
+    <path id="ala" d="M37 39Q23 19 1 24Q10 30 9 44Q18 40 22 53Q30 49 32 64Z" fill="url(#alas)"/>
+  </defs>
+  <use href="#ala"/><use href="#ala" transform="translate(100 0) scale(-1 1)"/>
+  <path d="M50 3C41 20 21 38 21 54a29 29 0 0 0 58 0C79 37 58 18 50 3Z" fill="url(#rojo)" stroke="#ff5464" stroke-width="1.5"/>
+  <path d="M33 40Q35 34 43 26" stroke="#ffb5af" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <g fill="#1e122b">
+    <ellipse cx="38" cy="50" rx="4" ry="5.2"/><ellipse cx="62" cy="50" rx="4" ry="5.2"/>
+    <path d="M38 60Q50 63 62 60Q59 72 50 72Q41 72 38 60"/>
+  </g>
+  <g fill="white">
+    <circle cx="37" cy="48" r="1.65"/><circle cx="61" cy="48" r="1.65"/>
+    <path d="M39 60L45 61L44 68ZM61 60L55 61L56 68Z"/>
+  </g>
+  <path d="M45 70Q50 66 55 70Q50 73 45 70" fill="#ff6372"/>
+</svg>
